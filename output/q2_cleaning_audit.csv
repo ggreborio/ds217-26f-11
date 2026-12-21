@@ -1,16 +1,16 @@
 rule,affected_values,result
 Reject rows with a station outside the release or a Chicago time without one UTC instance,6,rows_rejected
-Column air_temperature_c values outside allowed range,0,value_changes
-Column wet_bulb_temperature_c values outside allowed range,0,value_changes
-Column relative_humidity_pct values outside allowed range,0,value_changes
-Column rain_intensity_mm_per_hour values outside allowed range,0,value_changes
-Column interval_rain_mm values outside allowed range,1,value_changes
-Column total_rain_mm values outside allowed range,0,value_changes
-Column precipitation_type_code values outside allowed range,0,value_changes
-Column wind_direction_deg values outside allowed range,0,value_changes
-Column wind_speed_mps values outside allowed range,1,value_changes
-Column maximum_wind_speed_mps values outside allowed range,1,value_changes
-Column barometric_pressure_hpa values outside allowed range,0,value_changes
-Column solar_radiation_w_m2 values outside allowed range,0,value_changes
-Column battery_voltage_v values outside allowed range,0,value_changes
+Column air_temperature_c values outside allowed values,0,set_missing
+Column wet_bulb_temperature_c values outside allowed values,0,set_missing
+Column relative_humidity_pct values outside allowed values,0,set_missing
+Column rain_intensity_mm_per_hour values outside allowed values,0,set_missing
+Column interval_rain_mm values outside allowed values,1,set_missing
+Column total_rain_mm values outside allowed values,0,set_missing
+Column precipitation_type_code values outside allowed values,0,set_missing
+Column wind_direction_deg values outside allowed values,0,set_missing
+Column wind_speed_mps values outside allowed values,1,set_missing
+Column maximum_wind_speed_mps values outside allowed values,1,set_missing
+Column barometric_pressure_hpa values outside allowed values,0,set_missing
+Column solar_radiation_w_m2 values outside allowed values,0,set_missing
+Column battery_voltage_v values outside allowed values,0,set_missing
 Set solar radiation values between -20 and 0 to 0,5044,set_to_zero
